@@ -1,0 +1,4 @@
+# Copie para db.properties (não versionar a senha real)
+db.url=jdbc:postgresql://localhost:5432/livraria
+db.user=postgres
+db.password=troque-aqui

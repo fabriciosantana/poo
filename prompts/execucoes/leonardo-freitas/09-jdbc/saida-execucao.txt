@@ -1,0 +1,34 @@
+
+== Driver JDBC ==
+org.postgresql.Driver versão 42.7
+Conectado: PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+
+== Esquema Editora / Autor / Livro ==
+Tabelas criadas com PK, FK, UNIQUE e CHECK
+
+== CRUD com PreparedStatement ==
+INSERT -> id 1
+UPDATE -> 1 linha(s)
+SELECT -> [Livro[id=1, titulo=Java: How to Program, autor=Deitel, preco=349.90]]
+Busca com entrada maliciosa -> 0 resultado(s)
+DELETE -> 1 linha(s)
+Integridade referencial bloqueou INSERT (SQLState 23503)
+
+== Batch insert vs inserção individual (2000 linhas cada) ==
+Individual: 193 ms | Batch: 75 ms (2.6x mais rápido)
+
+== Paginação com LIMIT/OFFSET (página 2, 5 por página) ==
+[Individual 5, Individual 6, Individual 7, Individual 8, Individual 9]
+ResultSet rolável: total 4000 linhas, 1º da página = Individual 5
+
+== Transação: transferir 50.00 da conta 1 para 2 ==
+COMMIT realizado
+Saldos: [Ana=50.00, Bruno=70.00]
+
+== Transação: transferir 999.00 da conta 1 para 2 ==
+ROLLBACK: ERROR: new row for relation "conta" violates check constraint "conta_saldo_check"
+Saldos: [Ana=50.00, Bruno=70.00]
+
+== Savepoint ==
+Rollback parcial até o savepoint
+Editoras: [Pearson, Novatec, Casa do Código]
