@@ -1,0 +1,39 @@
+
+== 1. Divisão com try/catch (ArithmeticException e InputMismatchException) ==
+10 / 2 = 5
+Não é possível dividir por zero.
+Entrada inválida: digite apenas números inteiros.
+
+== 2. throw: validarIdade ==
+Idade 25 válida
+Erro: Idade não pode ser negativa: -3
+
+== 3. Prevenir em vez de tratar ==
+divisaoSegura(8, 0) = indefinido (divisor zero verificado antes da operação)
+
+== 4. finally fechando o Scanner ==
+Número lido: 42
+finally executado: Scanner fechado
+Valor não numérico: quarenta
+finally executado: Scanner fechado
+
+== 5. Encadeamento de exceções ==
+Capturada: Não foi possível converter '12x' em número
+Causa original: java.lang.NumberFormatException: For input string: "12x"
+java.lang.IllegalArgumentException: Não foi possível converter '12x' em número
+	at ExceptionsDemo.converter(ExceptionsDemo.java:109)
+	at ExceptionsDemo.main(ExceptionsDemo.java:37)
+Caused by: java.lang.NumberFormatException: For input string: "12x"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at ExceptionsDemo.converter(ExceptionsDemo.java:107)
+	... 1 more
+
+== 6. Exceção personalizada SaldoInsuficienteException ==
+Saque de 30.00 realizado. Saldo: 70.00
+Operação negada: saldo insuficiente (saldo: 70.00, saque solicitado: 500.00)
+
+== 7. try-with-resources ==
+Lido: Ana, 30 usando conexão-demo
+Recurso 'conexão-demo' fechado automaticamente
