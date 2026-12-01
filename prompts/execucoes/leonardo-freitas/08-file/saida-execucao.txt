@@ -1,0 +1,41 @@
+
+== Criar dados.txt com três linhas ==
+Executado duas vezes -> linhas no arquivo: 3
+
+== Informações do arquivo ==
+Nome: dados.txt
+Tamanho: 24 bytes
+Legível: true | Escrevível: true
+
+== createFile, BufferedWriter, BufferedReader, readString, delete ==
+BufferedReader: Java NIO.2
+BufferedReader: Path + Files
+readString: Java NIO.2 | Path + Files
+notas.txt existe após delete? false
+
+== APPEND ==
+[Linha 1, Linha 2, Linha 3, Linha 4 (append)]
+
+== createDirectory e createDirectories ==
+Criados: relatorios e a/b/c
+
+== DirectoryStream: arquivos .txt ==
+ - dados.txt
+
+== copy, move, deleteIfExists ==
+Cópia existe? false | Movido existe? true
+deleteIfExists: true
+
+== Erro comum: ler arquivo inexistente ==
+Arquivo não encontrado: nao-existe.txt
+
+== DataOutputStream / DataInputStream ==
+Gravados 4 ints em 16 bytes; lidos: [7, 42, 1000, -5]
+
+== Formatter (escrita) e Scanner (leitura) ==
+Ana    |  30 anos | saldo  1520.50
+Bruno  |  45 anos | saldo    89.90
+Linha com formato inválido ignorada: Carla trinta 10.00
+
+== Serialização de objetos ==
+Desserializado: Aluno[nome=Leonardo, matricula=2026, media=9.1] | igual ao original? true
