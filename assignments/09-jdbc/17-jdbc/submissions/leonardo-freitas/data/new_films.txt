@@ -1,0 +1,7 @@
+title;language_id;rent_duration;rental_rate;replacement_cost
+Codigo Limpo;1;99;2.99;19.99
+O Ultimo Commit;1;99;3.49;24.99
+Rio Sem Fim;5;7;1.99;14.99
+Deploy na Sexta;2;99;4.99;29.99
+Linha Quebrada;1
+Filme Invalido;1;dez;2.99;9.99
